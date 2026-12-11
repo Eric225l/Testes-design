@@ -1,0 +1,75 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.Oque-fazemos{
+    width: 100%;
+    height: 600px;
+    background-color: rgb(189, 211, 211);
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    flex-direction: column;
+}
+
+.title{
+    margin-top: 40px;
+}
+
+.cards-info{
+    margin-top: 40px;
+    display: flex;
+    gap:30px;
+    scroll-behavior: smooth;
+
+}
+
+.card{
+    height: 330px;
+    width: 300px;
+    flex-shrink: 0;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+
+}
+
+.section-buttons-navigate{
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.button-navigate{
+    height: 20px;
+    width: 20px;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    border: 0;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+    transition: all 0.2s ease-in;
+}
+
+.button-navigate:hover{
+    background-color: rgb(184, 184, 184);
+}
+
+@media (max-width: 992px){
+    .cards-info{
+        width: 630px;
+        overflow: hidden;
+    }
+
+    .button-navigate{
+        display: flex;
+    }
+}
+
+@media (max-width: 678px){
+    .cards-info{
+        width: 300px;
+    }
+}
